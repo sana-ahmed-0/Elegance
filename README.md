@@ -18,7 +18,7 @@ A modern and responsive jewelry e-commerce website built with HTML, CSS, and Jav
 * CSS3
 * JavaScript (ES6)
 
-## 🌐 Live Demo
+## Live Demo
 
 https://elegance-eosin.vercel.app/
 
